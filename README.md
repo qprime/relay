@@ -1,5 +1,7 @@
 # relay
 
+[Replay two conveyor handoffs](https://qprime.github.io/relay/) · [Engineering decisions and techniques](https://qprime.github.io/relay/#engineering)
+
 Relay draws a hard boundary between conversational control design and deterministic execution and verification.
 
 A natural-language description is used to author a YAML task specification. From that point forward, the pipeline is deterministic: Relay validates the specification, compiles its behavior into IEC 61131-3 Structured Text, executes it in a scan-cycle simulation, and evaluates temporal assertions against the resulting trace.
